@@ -1,0 +1,81 @@
+
+p{
+    text-decoration: underline;
+    font: size 24px;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 800;
+
+}
+
+
+body{
+    background-color: darkblue;
+    /*background-image: url(Screenshot\ 2025-07-02\ 040843.png);
+    /*background-repeat: no-repeat;*/
+    /*background-size: cover;*/
+
+    
+}
+
+
+h4{
+    text-decoration: underline;
+    color: chocolate;
+    font-variant: small-caps;
+    border-style: solid;
+    border-color: crimson;
+    border-width: 10px;
+    border-top: dashed green;
+
+    margin: 30px 40px 50px 60px;
+    
+}
+
+
+h2{
+    text-decoration: underline;
+    color: chocolate;
+    font-variant: small-caps;
+    border-style: solid;
+    border-color: crimson;
+    border-width: 10px;
+    border-top: dashed green;
+    padding: 50px 20px;
+
+
+}
+
+
+ul{
+    color: blueviolet;
+    font-weight: 900;
+
+}
+
+.c1{
+    color: crimson;
+}
+
+
+a:link{
+    color: aqua;
+    text-decoration: none;
+}
+
+a:visited{
+    color: rebeccapurple;
+    font-weight: 900;
+
+}
+
+a:hover{
+    color: red;
+    font-size: larger;
+}
+
+a:active{
+    text-decoration: wavy;
+}
+
+
